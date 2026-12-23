@@ -1,0 +1,8 @@
+/pages/about/ /about/ 301
+/pages/build-grave/ /build-grave/ 301
+/pages/repair-close/ /repair-close/ 301
+/pages/works/ /works/ 301
+/pages/knowledge/ /knowledge/ 301
+/pages/contact/ /contact/ 301
+/pages/privacy-policy/ /privacy-policy/ 301
+/.htaccess /404.html 404
